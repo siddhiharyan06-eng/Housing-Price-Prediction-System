@@ -1,0 +1,40 @@
+# Housing Price Prediction System
+
+## Project Overview
+The Housing Price Prediction System is a Machine Learning project developed using Python. It predicts the estimated price of a house based on various property features.
+
+## Technologies Used
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Scikit-learn
+- Random Forest Regression
+- Tkinter
+- Joblib
+
+## Features
+- House area input
+- Bedrooms and bathrooms selection
+- Stories and parking details
+- Main road availability
+- Guest room and basement availability
+- Air conditioning and hot water heating
+- Furnishing status
+- Automatic house price prediction
+- Graphical User Interface (GUI)
+
+## Machine Learning Model
+Random Forest Regression is used to predict housing prices based on property features.
+
+## How to Run
+1. Clone or download this repository.
+2. Install the required libraries.
+3. Make sure the trained model files are available.
+4. Run the Python application.
+
+## Author
+Siddhi Haryan
+
+## Project Type
+Machine Learning | Python | Data Science
